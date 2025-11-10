@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: app-monitor
+  name: app-monitor
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: app-monitor
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: app-monitor
+    spec:
+      containers:
+      - image: gehanliyanage0815/app-monitor
+        name: app-monitor
+        resources: {}
+status: {}
